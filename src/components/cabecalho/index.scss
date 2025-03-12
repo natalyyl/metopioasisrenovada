@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.header{
+    position: fixed;
+    background-color: rgb(238, 243, 240);
+    display:flex;
+    align-items: center;
+    flex-direction:row;
+    width: 100%;
+    height: 15vh;
+    .logotipo{
+        margin-left: 10px;
+        align-items: center;
+        font-family: "Abril Fatface", serif;
+        font-weight: 400;
+        color: rgb(17, 75, 22);
+        font-style: normal;
+    }
+    .logo{
+       border: 2px solid green;
+       border-radius:30px;
+       width: 45px;
+       height: 45px;
+    }
+    .navigation{
+        display:flex;
+        align-items: center;
+        justify-content:flex-start;
+        width: 60%;
+        flex-direction: row-reverse;
+        font-family: "Cinzel", serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+       
+       button{
+        font-size: 22px;
+        color: rgb(75, 52, 23);
+        padding: 13px;
+        border: none;
+       }
+       button:hover{
+        border-top:1px solid rgba(20, 48, 20, 0.781) ;
+        border-bottom: 2px solid rgba(165, 42, 42, 0.712);
+        border-left: 1px solid rgba(20, 48, 20, 0.671);
+        border-right: 2px solid rgba(165, 42, 42, 0.692);
+        border-radius: 10px;
+
+       }
+    }
+}

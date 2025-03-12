@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.Dicas{
+    .header{
+        background-image: url("/assets/image/Home (1).png");
+        position: fixed;
+        background-color: rgb(238, 243, 240);
+        display:flex;
+        align-items: center;
+        flex-direction:row;
+        width: 100%;
+        height: 15vh;
+        .logotipo{
+            margin-left: 10px;
+            align-items: center;
+            font-family: "Abril Fatface", serif;
+            font-weight: 400;
+            color: rgb(17, 75, 22);
+            font-style: normal;
+        }
+        .logo{
+           border: 2px solid green;
+           border-radius:30px;
+           width: 45px;
+           height: 45px;
+        }
+        .searches{
+            display:flex;
+            width: 60%;
+            flex-direction: row-reverse;
+            gap: 25px;
+            font-family: "Cinzel", serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;
+
+    
+           
+           button{
+            font-size: 18px;
+            color: rgb(75, 52, 23);
+            border: none;
+           }
+           button:hover{
+            border-top:none ;
+            border-bottom: 2px solid rgba(165, 42, 42, 0.712);
+            border-left: none;
+            border-right: none;
+            border-radius: 8px;
+            padding: 3px;
+            
+           }
+        }
+    }
+    .imgTree{
+        background-image: url("/assets/image/Home (1).png");
+        width: 100%;
+        height: 100vh;
+        .imgg{
+            width: 80%;
+            padding: 140px 10px 40px 170px;
+            margin: 0px ;
+            height: 45vh;
+            gap: 20px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            img{
+                margin: 270px 60px 10px 50px;
+                width: 70vh;
+                display: flex;
+                align-items: center;
+                border-radius: 5px 150px 5px 150px;
+                border: 9px double rgb(84, 97, 24) ;
+                height: 70vh;
+            }
+        }
+        
+    }
+}
+

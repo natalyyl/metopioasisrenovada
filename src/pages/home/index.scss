@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.Home{
+    display:flex;
+    flex-direction: column;
+    .header{
+        position: fixed;
+        background-color: rgb(238, 243, 240);
+        display:flex;
+        align-items: center;
+        flex-direction:row;
+        width: 100%;
+        height: 15vh;
+        .logotipo{
+            margin-left: 10px;
+            align-items: center;
+            font-family: "Abril Fatface", serif;
+            font-weight: 400;
+            color: rgb(17, 75, 22);
+            font-style: normal;
+        }
+        .logo{
+           border: 2px solid green;
+           border-radius:30px;
+           width: 55px;
+           margin: 10px;
+           height: 55px;
+        }
+        .navigation{
+            display:flex;
+            width: 60%;
+            flex-direction: row-reverse;
+            gap: 25px;
+            font-family: "Cinzel", serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;
+           
+           p{
+            font-size: 22px;
+            color: rgb(75, 52, 23);
+           }
+           p:hover{
+            border-top:1px solid rgba(20, 48, 20, 0.781) ;
+            border-bottom: 2px solid rgba(165, 42, 42, 0.712);
+            border-left: 1px solid rgba(20, 48, 20, 0.671);
+            border-right: 2px solid rgba(165, 42, 42, 0.692);
+            border-radius: 10px;
+
+           }
+        }
+    }
+
+    .container{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        gap: 25px;
+        .metoImage{
+            margin: 110px 0px 0px 80px;
+            width: 50%;
+           img{
+            height: 500px;
+            border: 3px solid rgb(59, 34, 5);
+            border-radius: 100px;
+            
+           } 
+        }
+        .metoText{
+            display: flex;
+            flex-direction: column;
+            margin: 180px 60px 30px 30px;
+            padding: 20px;
+            width:50%;
+            max-width: 100vh;
+            min-width: 10%;
+            h1{
+                font-family: "Cinzel", serif;
+                width: 100%;
+                font-weight: 200;
+                font-size: 50px;;
+                color: rgb(75, 83, 29);
+                margin-bottom: 65px;
+            }
+            P{
+                font-family: "Cinzel", serif;
+                padding: 10px;
+                font-weight: 300;
+                width: 80%;
+            }
+        }
+    }
+    .box{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        min-width: 100%;
+        width: 100%;
+        height: 70vh;
+        background-image: url("/assets/image/tagare.png");
+        border-radius: 25px 25px 0px 0px;
+        margin-top: 70px;
+        h1{
+            font-family: "Cinzel", serif;
+            font-weight: 500;
+            color:rgba(8, 8, 5, 0.822);
+        }
+        textarea{
+            width: 50%;
+            max-width: 60%;
+            height: 90%;
+            margin: 20px;
+            background-image: url("/assets/image/tagare.png");
+            border: 1px solid white;
+            border-radius: 5px;
+            padding: 40px;
+        }
+        .textarea:focus{
+            outline: none;
+            border: 1px solid rgb(92, 56, 9);
+        }
+    }
+}

@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+margin: 0px;
+padding: 0px;
+gap: 0px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: 600px;
+        
+.login{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    max-width: 700px;
+    height: 500px;
+    border-radius: 25px;
+    margin: 2rem;
+    box-shadow: 4px 4px 80px 5px rgba(0, 128, 0, 0.514) ;
+        
+.rightside{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+    width:100%;
+    height: 85%;
+    border-radius: 0px 25px 25px 0px;
+    gap: 10px;
+    border: solid rgb(255, 255, 255);
+    padding: 40px;
+    .tituloRight{
+        font-weight: 600;
+        text-align: center;
+        font-size: x-large;
+        min-width: 70%;
+        max-width: 90%;
+        height: 50px;
+        color: rgb(117, 59, 20);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        border-left: brown solid ;
+        border-bottom:none;
+        border-top: none;
+        border-right: brown solid;
+        border-radius: 60px 15px 70px 15px;
+        padding: 20px 40px 0px 40px;
+        margin-bottom: 60px;
+        text-transform: uppercase;
+    } 
+        
+.input{
+    margin: 0px;
+    width: 100%;
+    padding: 4px;
+    border:none;
+    border-bottom: solid brown 1px;
+}
+.input:focus{
+    background-color: rgba(19, 92, 92, 0.212);
+    transition: 1.0s;
+    border-radius: 26px ;
+    border: none;
+    outline: none;
+    color: rgb(60, 60, 66);
+    width: 95%;
+}
+.open{
+    display: flex;
+    width: 100%;
+    flex-direction: row-reverse;
+    height: 50px;
+}
+button{
+    width: 70px;
+    height: 25px;
+    margin-top: 30px;
+    padding: 2px;
+    border: none;
+    opacity: 0.9;
+    border-radius: 5px;
+    background-color: rgba(142, 172, 122, 0.897);
+  }
+button:hover{
+    border: 2px solid green;
+    transition: 0.3S;
+    border-radius: 5px;
+    background-color: rgba(0, 128, 0, 0.541);
+
+}
+.loginRight{
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(46, 46, 46);
+}
+.senhaRight{
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(46, 46, 46);
+    margin-top: 30px;
+}
+      
+
+.cadastro{
+    margin-top: 60px;
+    text-align: end;
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgb(121, 120, 120);
+        
+.cadastro a{
+    margin-top: 60px;
+    text-align: end;
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: rgba(15, 73, 13, 0.904);
+    text-decoration: none;
+}
+
+}
+}
+.leftside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 85%;
+    border-radius: 25px 0px 0px 25px;
+    background-image: url('/assets/image/fundo2.png');
+    padding: 40px;
+    opacity: 0.7;
+    border: solid rgb(255, 255, 255); 
+    position: relative;   
+    overflow: hidden;
+    .titulo{
+        color: rgba(90, 53, 19, 0.658);
+        height: 70%;
+        margin-top: 40px;
+        text-align: center;
+        left: 0;
+        animation: mover 12s ease-in-out forwards;
+     }
+     
+.imgic{
+    animation: mover 12s ease-in-out forwards;
+    border-radius: 40px;
+    width: 90%;
+    height: 50vh;
+}
+.introducao{
+    animation: mover 12s ease-in-out forwards;
+    font-size: small;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: rgb(27, 85, 10);
+}
+   }
+ }
+ 
+@keyframes mover{
+    0%{
+        left: 0;
+    }
+    50% {
+        left: 50%;
+        transform: translatey(-20%); /* Para garantir que o centro fique no meio */
+      }
+    100%{
+        left: 50%;
+        transform: translatey(100vh);
+    }
+}
+}
+
+
+
+
