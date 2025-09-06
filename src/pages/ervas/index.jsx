@@ -1,7 +1,10 @@
 import "./index.scss"
+import Cabecalho from "../../components/cabecalho"
 export default function Ervas(props) {
     return(
         <div class="Ervas">
+<Cabecalho dicas='Dicas' habito='Desenvolvendo o habito' home='Home'/>
+
         <div class="titulo">
             <h1>Ervas e Plantas de limpeza energértica</h1>
         </div>

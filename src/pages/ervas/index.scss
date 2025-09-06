@@ -5,17 +5,107 @@
 }
 
 .Ervas{
-    background-image: url("/assets/image/fundo.png");
-    background-color: rgb(224, 251, 224);
+    background-color: rgb(250, 246, 237);
     padding: 0px 16px 0px 0px ;
+
+    
+.header{
+    position: fixed;
+    background-color: rgb(238, 243, 240);
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    width: 100%;
+    height: 15vh;
+    .logotipo{
+        
+        margin-left: 10px;
+        align-items: center;
+        font-family: "Abril Fatface", serif;
+        font-weight: 400;
+        color: rgb(17, 75, 22);
+        font-style: normal;
+        
+    
+}
+    .logo{
+       border: 2px solid green;
+       border-radius:30px;
+       width: 45px;
+       height: 45px;
+    }
+    .navigation{
+        display:flex;
+        align-items: center;
+        justify-content:flex-start;
+
+        flex-direction: row-reverse;
+        font-family: "Cinzel", serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+       
+       button{
+        font-size: 22px;
+        color: rgb(75, 52, 23);
+        padding: 13px;
+        border: none;
+        background-color: rgb(238, 243, 240);
+
+       }
+       button:hover{
+        border-top:1px solid rgba(20, 48, 20, 0.781) ;
+        border-bottom: 2px solid rgba(165, 42, 42, 0.712);
+        border-left: 1px solid rgba(20, 48, 20, 0.671);
+        border-right: 2px solid rgba(165, 42, 42, 0.692);
+        border-radius: 10px;
+
+       }
+    }
+
+    @media(min-width:52px) and (max-width:760px){
+       .logotipo{
+        margin:0 0 0 10px;
+        align-items: center;
+        font-family: "Abril Fatface", serif;
+        font-weight: 100;
+        color: rgb(17, 75, 22);
+        font-style: normal;
+            h1{
+                font: 1.5em "Abril Fatface", serif;;
+            }
+    }
+     
+        .navigation{
+            display:flex;
+            align-items: end;
+            justify-content:end;
+            font-family: "Cinzel", serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;
+                    
+       button{
+        font-size: 12px;
+        color: rgb(75, 52, 23);
+        padding: 8px;
+        border: none;
+        margin: 10px;
+       }
+    }
+        }
+     
+    
+}
        .titulo{
         display: flex;
         justify-content: center;
         text-align: center;
-        background-color: #87b883;
+        background-color: #88b883b9;
+        color: #0c1506;
         width: 100%;
         height: 60px;
-        padding: 10px;
+        padding: 90px 0px 20px 0px;
         top: 0;
     }
     
@@ -31,12 +121,18 @@
         border-radius: 0;
         display: flex;
         flex-direction: row;
-        align-items: center;
-        justify-content: center;
-        background-color: #87b883;
+        background-color: #88b883b9;
+        color: #0c1506;
         width: 100%;
-        position: relative;
         height: 60px;
+        justify-content: center;
+
+        h1{
+            display: flex;
+            align-items: center;
+            align-content: center;
+            text-align: center;
+        }
     }
     div{
         border: 2px solid rgb(114, 31, 31);
@@ -53,6 +149,7 @@
 
             width: 90%;
             height: 200px;
+            border-radius: 10px;
         }
         h2{
             color: #427624;
@@ -71,46 +168,42 @@
     }
     }  
     
-@media(min-width:52px) and (max-width:760px){
-   
-    .titulo{
-        font-size:xx-small ;
-        height: 55px;
-        display:flex;
-        justify-content: left;
-        align-items: center;
-        color: #252624;
-        width: 100%;
-    }
-  
-   .titulo2{
-        font-size:xx-small ;
-        height: 50px;
-        display:flex;
-        justify-content: left;
-        justify-items: left;
-        align-items:end;
-        align-content: end;
-        color: #252624;
-        width: 100%;
-        text-align: left;
-        
-    }
-   
-    .Ervas{
-        
-        .limpeza{
-            
-            width: 90%;
-            div{
-                display: flex;
-                width: 70%;
+    @media (max-width: 760px) {
+        .Ervas {
+          padding: 0 8px;
+      
+          .header {
+            flex-direction: column;
+            height: auto;
+      
+            .logotipo h1 {
+              font-size: 1.2em;
             }
+      
+            .navigation button {
+              font-size: 14px;
+              padding: 8px;
+            }
+          }
+      
+          .titulo, .titulo2 {
+            font-size: small;
+            padding: 5px;
+            text-align: center;
+          }
+      
+          .limpeza {
+            width: 100%;
+            align-items: center;
+      
+            div {
+              width: 90%;
+              margin-bottom: 15px;
+            }
+          }
         }
-    }
-    
-
-}  
+      }
+      
 }
 
 

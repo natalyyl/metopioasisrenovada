@@ -7,54 +7,96 @@
 .Home{
     display:flex;
     flex-direction: column;
-    .header{
-        position: fixed;
-        background-color: rgb(238, 243, 240);
+  
+.header{
+    position: fixed;
+    background-color: rgb(238, 243, 240);
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    width: 100%;
+    height: 15vh;
+    .logotipo{
+        
+        margin-left: 10px;
+        align-items: center;
+        font-family: "Cinzel", serif;
+        font-weight: 400;
+        color: rgb(17, 75, 22);
+        font-style: normal;  
+}
+    .logo{
+       border: 2px solid green;
+       border-radius:30px;
+       width: 45px;
+       height: 45px;
+    }
+    .navigation{
         display:flex;
         align-items: center;
-        flex-direction:row;
-        width: 100%;
-        height: 15vh;
-        .logotipo{
-            margin-left: 10px;
-            align-items: center;
-            font-family: "Abril Fatface", serif;
-            font-weight: 400;
-            color: rgb(17, 75, 22);
-            font-style: normal;
-        }
-        .logo{
-           border: 2px solid green;
-           border-radius:30px;
-           width: 55px;
-           margin: 10px;
-           height: 55px;
-        }
+        justify-content:flex-start;
+
+        flex-direction: row-reverse;
+        font-family: "Cinzel", serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+       
+       button{
+        font-size: 22px;
+        color: rgb(75, 52, 23);
+        padding: 13px;
+        border: none;
+        background-color: rgb(238, 243, 240);
+
+       }
+       button:hover{
+        border-top:1px solid rgba(20, 48, 20, 0.781) ;
+        border-bottom: 2px solid rgba(165, 42, 42, 0.712);
+        border-left: 1px solid rgba(20, 48, 20, 0.671);
+        border-right: 2px solid rgba(165, 42, 42, 0.692);
+        border-radius: 10px;
+
+       }
+    }
+
+    @media(min-width:52px) and (max-width:760px){
+       .logotipo{
+        margin:0 0 0 10px;
+        align-items: center;
+        font-family: "Cinzel", serif;
+        font-weight: 100;
+        color: rgb(17, 75, 22);
+        font-style: normal;
+            h1{
+                font: 1.5em "Cinzel", serif;;
+            }
+    }
+     
         .navigation{
             display:flex;
-            width: 60%;
-            flex-direction: row-reverse;
-            gap: 25px;
+            align-items: center;
+            justify-content:end;
             font-family: "Cinzel", serif;
             font-optical-sizing: auto;
             font-weight: weight;
             font-style: normal;
-           
-           p{
-            font-size: 22px;
-            color: rgb(75, 52, 23);
-           }
-           p:hover{
-            border-top:1px solid rgba(20, 48, 20, 0.781) ;
-            border-bottom: 2px solid rgba(165, 42, 42, 0.712);
-            border-left: 1px solid rgba(20, 48, 20, 0.671);
-            border-right: 2px solid rgba(165, 42, 42, 0.692);
-            border-radius: 10px;
-
-           }
-        }
+                    
+       button{
+        font-size: 12px;
+        color: rgb(75, 52, 23);
+        padding: 8px;
+        border: none;
+        margin: 10px;
+       }
     }
-
+        .logo{
+            height: 35px;
+        }
+        }
+     
+    
+}
     .container{
         display: flex;
         flex-direction: row;
@@ -125,4 +167,17 @@
             border: 1px solid rgb(92, 56, 9);
         }
     }
+
+
+
+    @media(min-width:52px) and (max-width:760px){
+        .container{
+            display: flex;
+            flex-direction: column;
+        }
+        .header{
+            height: 22vh;
+        }
+    }
+
 }
